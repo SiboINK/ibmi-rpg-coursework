@@ -53,6 +53,3 @@ The programs were written using **RPG IV in fully free-format syntax** — the m
 
 Open the project's folder and start with its `README.md`. The README explains what the program does, the business problem it solves, and which RPG concepts it demonstrates, with inline links to the relevant screenshots. The original `.docx` is kept as the source of truth, and PNGs of every screen and source listing are in `screenshots/`.
 
----
-
-*Built with attention to clean structure, readable source code, and the conventions used in production IBM i shops. Feedback and opportunities welcome — anuarayech@gmail.com.*
