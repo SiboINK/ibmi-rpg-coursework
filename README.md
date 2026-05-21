@@ -3,7 +3,8 @@
 A collection of business applications written in **Free-Format RPG IV** for the **IBM i** platform ( AS/400 / iSeries). These projects were developed as part of my coursework and exercise the full stack of skills used in real-world IBM i shops: embedded SQL, interactive 5250 display files, printer reports, modular service programs, file maintenance, and error handling.
 
 **Author:** Anuar Vazquez
-**Contact:** anuarayech@gmail.com
+**Email:** [anuarayech@gmail.com](mailto:anuarayech@gmail.com)
+**LinkedIn:** [linkedin.com/in/anuar-vazquez-1541a1406](https://www.linkedin.com/in/anuar-vazquez-1541a1406/)
 
 ---
 
